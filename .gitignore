@@ -1,0 +1,38 @@
+## Visual Studio - Archivos de caché y configuración local
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## Archivos de usuario de Visual Studio (guardan la posición de ventanas, etc.)
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Archivos de Rider / JetBrains
+.idea/
+*.sln.iml
+
+## Archivos de Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+
+## Resultados de pruebas (Test Results)
+[Tt]est[Rr]esult*/
+[Bb]uild[尝]og.*
+
+## Paquetes NuGet (Se restauran automáticamente, no se suben)
+*.nuget.props
+*.nuget.targets
+packages/
+
+## Archivos del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
