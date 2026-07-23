@@ -3,7 +3,7 @@
 //1. Recorra una matriz nxm y reemplace los valores negativos por un número positivo
 
 /*
-int[,] numbers = new int[3,3] { { -1, 2, -3 }, { 6, -8, 9 }, { -3, 4, -5 } };
+int[,] numbers = new int[3, 3] { { -1, 2, -3 }, { 6, -8, 9 }, { -3, 4, -5 } };
 
 Console.WriteLine("Matriz original");
 
@@ -38,7 +38,6 @@ for (int i = 0; i < numbers.GetLength(0); i++)
     Console.WriteLine();
 }
 */
-
 
 //2. Calcule el promedio de los números positivos de un array de números flotantes.
 
@@ -238,10 +237,10 @@ Console.WriteLine($"la suma de los primeros {n} números impares es: {suma}");
 
 //13. Realice la implementación de las firmas de las  siguientes invocaciones
 //float promedio = PromedioDevalores(valores);
-//FuncionMisteriosa('M','i','S','t','E',"rio");
-//int []valores = WTF("Hey",3>5,45.3);
+//FuncionMisteriosa('M', 'i', 'S', 't', 'E', "rio");
+//int[] valores = WTF("Hey", 3 > 5, 45.3);
 
-/*
+
 static float PromedioDevalores(float[] valores)
 {
     return 0;
@@ -256,7 +255,7 @@ static int WTF(string a, bool b, double c)
 {
     return 0;
 }
-*/
+
 
 //20. Realice una función que reciba como parámetro una matriz de número enteros y un número
 //entero entre 0 y 9, luego la función debe buscar el número en la matriz e imprimir el índice
